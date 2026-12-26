@@ -1,0 +1,34 @@
+{
+  "name": "dsh-crash",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "崩溃插件", "en": "Crash Plugin" },
+    "icon": "bug",
+    "contributes": {
+      "composer.strip": [
+        { "id": "crash-strip", "icon": "bug", "panel": "crash" }
+      ],
+      "panels": [
+        {
+          "id": "crash",
+          "title": { "zh": "崩溃插件", "en": "Crash Plugin" },
+          "icon": "bug",
+          "placement": ["session.tab", "features", "chat.panel"],
+          "presentation": "sheet"
+        }
+      ]
+    }
+  }
+}
